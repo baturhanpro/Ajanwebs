@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI tarayıcı ve ajan ürünlerinin özellik karşılaştırması">
+  <title>Ajanlar ve AI Tarayıcıları Karşılaştırması</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <input class="theme-radio" type="radio" name="theme" id="theme-solar" checked>
+  <input class="theme-radio" type="radio" name="theme" id="theme-mint">
+  <input class="theme-radio" type="radio" name="theme" id="theme-night">
+  <input class="theme-radio" type="radio" name="theme" id="theme-ink">
+
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#ust" aria-label="Ajanwebs ana sayfa">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>Ajan<span>webs</span></span>
+      </a>
+
+      <fieldset class="theme-switcher" aria-label="Sayfa temasını seçin">
+        <legend>Temalar</legend>
+        <label for="theme-solar" title="Güneş teması">
+          <span class="theme-dot solar" aria-hidden="true"></span>
+          <span>Güneş</span>
+        </label>
+        <label for="theme-mint" title="Misk teması">
+          <span class="theme-dot mint" aria-hidden="true"></span>
+          <span>Misk</span>
+        </label>
+        <label for="theme-night" title="Gece teması">
+          <span class="theme-dot night" aria-hidden="true"></span>
+          <span>Gece</span>
+        </label>
+        <label for="theme-ink" title="Mürekkep teması">
+          <span class="theme-dot ink" aria-hidden="true"></span>
+          <span>Mürekkep</span>
+        </label>
+      </fieldset>
+    </header>
+
+    <main id="ust">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Ürün karşılaştırması / 2026</p>
+          <h1 id="hero-title">Doğru AI aracı,<br><em>işine göre</em> seçilir.</h1>
+          <p class="hero-lede">Sohbet, araştırma, tarama ve masaüstü otomasyonu gibi yetenekleri tek bir matrisle inceleyin.</p>
+          <a class="primary-action" href="#karsilastirma">Karşılaştırmaya git <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <figure class="hero-visual" aria-label="Özelliklerin iş akışındaki ilişkisini gösteren infografik">
+          <svg viewBox="0 0 520 440" role="img" aria-labelledby="infographic-title infographic-desc">
+            <title id="infographic-title">AI ajanı özellik infografiği</title>
+            <desc id="infographic-desc">Araştırma, tarama ve masaüstü görevlerinin birleşerek bir iş akışı oluşturmasını gösterir.</desc>
+            <defs>
+              <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="var(--accent)" />
+                <stop offset="1" stop-color="var(--accent-strong)" />
+              </linearGradient>
+            </defs>
+            <circle class="orbit orbit-one" cx="260" cy="220" r="160"/>
+            <circle class="orbit orbit-two" cx="260" cy="220" r="112"/>
+            <circle class="core" cx="260" cy="220" r="72"/>
+            <text class="core-top" x="260" y="207" text-anchor="middle">AKILLI</text>
+            <text class="core-main" x="260" y="238" text-anchor="middle">İŞ AKIŞI</text>
+            <g class="node node-one">
+              <circle cx="260" cy="50" r="38"/>
+              <text x="260" y="55" text-anchor="middle">Araştır</text>
+            </g>
+            <g class="node node-two">
+              <circle cx="418" cy="252" r="38"/>
+              <text x="418" y="257" text-anchor="middle">Tara</text>
+            </g>
+            <g class="node node-three">
+              <circle cx="145" cy="330" r="38"/>
+              <text x="145" y="335" text-anchor="middle">Uygula</text>
+            </g>
+            <g class="node node-four">
+              <circle cx="99" cy="151" r="34"/>
+              <text x="99" y="156" text-anchor="middle">BYOK</text>
+            </g>
+            <path class="flow" d="M260 88 C260 130 260 145 260 148"/>
+            <path class="flow" d="M380 242 C340 232 315 226 325 220"/>
+            <path class="flow" d="M175 310 C205 290 220 270 205 250"/>
+            <path class="flow" d="M130 162 C168 180 190 200 198 204"/>
+          </svg>
+          <figcaption><span>01</span> Konuşmadan uygulamaya tek akış</figcaption>
+        </figure>
+      </section>
+
+      <section class="intro-grid" aria-label="Karşılaştırma yaklaşımı">
+        <div>
+          <p class="section-number">01</p>
+          <h2>Önce ihtiyacını,<br>sonra yeteneği seç.</h2>
+        </div>
+        <p>Bu sayfa, kaynak görseldeki matrisin Türkçe ve okunaklı bir özetini sunar. Bir “Evet” hücresi, ilgili yeteneğin üründe mevcut olduğunu belirtir; “Kısmen” varsa kapsamın sınırlı olduğunu ima eder.</p>
+      </section>
+
+      <section id="karsilastirma" class="comparison" aria-labelledby="comparison-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Özellik matrisi</p>
+            <h2 id="comparison-title">Yan yana karşılaştır</h2>
+          </div>
+          <p>Kaynak görseldeki değerler aynen korunmuştur.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Özellik</th>
+                <th scope="col">diting</th>
+                <th scope="col">webfox</th>
+                <th scope="col">hakase</th>
+                <th scope="col">Azul</th>
+                <th scope="col">carlos</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Sohbet</th><td>Hayır</td><td>Hayır</td><td><span class="value yes">Evet</span></td><td><span class="value yes">Evet</span></td><td>Hayır</td></tr>
+              <tr><th scope="row">Research</th><td><span class="value yes">Evet</span></td><td><span class="value yes">Evet</span></td><td><span class="value yes">Evet</span></td><td><span class="value yes">Evet</span></td><td>Hayır</td></tr>
+              <tr><th scope="row">Browsing</th><td>Hayır</td><td>Hayır</td><td><span class="value partial">Kısmen</span></td><td><span class="value full">Tam Tül</span></td><td>Hayır</td></tr>
+              <tr><th scope="row">TÜİ Şovu</th><td>Hayır</td><td>Hayır</td><td><span class="value partial">Kısmen</span></td><td><span class="value yes">Evet</span></td><td><span class="value yes">Evet</span></td></tr>
+              <tr><th scope="row">BYOK</th><td><span class="value full">Tam</span></td><td><span class="value full">Tam</span></td><td><span class="value full">Tam</span></td><td><span class="value full">Tam</span></td><td><span class="value full">Tam</span></td></tr>
+              <tr><th scope="row">Keyless Search</th><td>Hayır</td><td>Hayır</td><td><span class="value yes">Evet</span></td><td><span class="value yes">Evet</span></td><td>Hayır</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="logic" aria-labelledby="logic-title">
+        <div class="logic-example">
+          <p class="section-number">02</p>
+          <h2 id="logic-title">Karşılaştırma mantığı<br>tek soruda anlaşılır.</h2>
+          <blockquote>
+            “Araştırma yapıp o sonuçları kendi tarayıcı akışına bağlayacak bir araç mı istiyorum?”
+          </blockquote>
+          <p><strong>Örnek:</strong> Sohbet + Research + Browsing + BYOK = geniş kapsamlı bir çalışma akışı. Görüldüğü gibi Hakase bu dört yetenekte en dengeli seçimleri sunuyor; daha özel ihtiyaçlarda ise BYOK veya keyless arama tek başına belirleyici olabilir.</p>
+        </div>
+
+        <ol class="logic-steps" aria-label="Seçim adımları">
+          <li><span>1</span><div><strong>Gereksinimi işaretle</strong><small>Sohbet mi, araştırma mı, tarama mı?</small></div></li>
+          <li><span>2</span><div><strong>Kapıyı kontrol et</strong><small>BYOK ve keyless seçeneklerin var mı?</small></div></li>
+          <li><span>3</span><div><strong>İş akışına göre seç</strong><small>En geniş kesişimi veren ürünü incele.</small></div></li>
+        </ol>
+      </section>
+
+      <section class="products" aria-labelledby="products-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Ürünler</p>
+            <h2 id="products-title">Kısa ürün mini tanıtımları</h2>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-index">01</div>
+            <h3>diting</h3>
+            <p>Yerel ve belge odaklı AI çalışma masası yaklaşımı; araştırma yanında tam BYOK desteğiyle öne çıkıyor.</p>
+            <p class="github-note"><strong>GitHub yorumu:</strong> Masaüstü deposu JavaScript tabanlı, yerel öncelikli çalışma, belge analizi ve Agent yürütme vurgusu yapıyor. 2 yıldızlı, açık lisans belirtilmemiş.</p>
+            <div class="card-links">
+              <a href="https://diting.cc/" target="_blank" rel="noopener noreferrer" aria-label="diting resmi adresini yeni sekmede aç">Resmî adres <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/shuaiyinoo/Diting_AI_Desktop" target="_blank" rel="noopener noreferrer" aria-label="diting GitHub deposunu yeni sekmede aç">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-index">02</div>
+            <h3>webfox</h3>
+            <p>Kaynak görselde araştırma odaklı ve tam BYOK olarak listelenen ürün. Kimlik doğrulaması tamamlanamadı.</p>
+            <p class="github-note"><strong>GitHub yorumu:</strong> mavam/webfox; terminalden arama, sayfa çıkarma, grounded yanıt ve derin araştırma sunan TypeScript projesi. MIT lisanslı ve 94 yıldızlı; ekran görüntüsündeki Webfox ile kesin eşleşme doğrulanmadı.</p>
+            <div class="card-links">
+              <span class="unverified">Olası kimlik; resmî ürün bağlantısı yok</span>
+              <a href="https://github.com/mavam/webfox" target="_blank" rel="noopener noreferrer" aria-label="Webfox olası GitHub deposunu yeni sekmede aç">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-index">03</div>
+            <h3>hakase</h3>
+            <p>Sohbet, araştırma ve anahtar içermeyen aramayı bir araya getirir; tarama yeteneği kaynakta kısmen gösterilir.</p>
+            <p class="github-note"><strong>GitHub yorumu:</strong> Kaynak ad alanıyla uyuşan resmi kapsamlı depo ve bağlı web sitesi mevcut. Repo MIT lisanslı; eklenen veriler 2024'te güncellenmiş, popülerlik ölçütü henüz düşük.</p>
+            <div class="card-links">
+              <a href="https://hakase-ai.zeroday0619.dev/" target="_blank" rel="noopener noreferrer" aria-label="Hakase resmi adresini yeni sekmede aç">Resmî adres <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/HakaseAI/hakase-ai.zeroday0619.dev" target="_blank" rel="noopener noreferrer" aria-label="Hakase GitHub deposunu yeni sekmede aç">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-index">04</div>
+            <h3>Azul</h3>
+            <p>Tam tarama, sohbet, araştırma ve keyless arama seçenekleriyle geniş kapsamlı bir profil sunar.</p>
+            <p class="github-note"><strong>GitHub yorumu:</strong> “Azul AI agent smith” adında Python deposu bulunuyor; yıldız ve lisans bilgisi yok. Ad benzerliği nedeniyle olası bir eşleşme sayılıyor, ürün kimliği kesin doğrulanmadı.</p>
+            <div class="card-links">
+              <span class="unverified">Olası kimlik; resmî ürün bağlantısı yok</span>
+              <a href="https://github.com/Neva-Y/Azul-AI-agent-smith" target="_blank" rel="noopener noreferrer" aria-label="Azul olası GitHub deposunu yeni sekmede aç">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-index">05</div>
+            <h3>carlos</h3>
+            <p>Matristede TÜİ Şovu, tam BYOK ve keyless olmayan bir profil olarak öne çıkar.</p>
+            <p class="github-note"><strong>GitHub yorumu:</strong> Ad benzerliğindeki genel AI projeleri bulundu; bunlar bu matristeki ürünle aynı ürün olarak doğrulanmadı. Kesin bir GitHub depo bağlantısı verilmedi.</p>
+            <div class="card-links">
+              <span class="unverified">GitHub kimliği doğrulanamadı</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Ajanwebs <span>•</span> Özellik matrisi</p>
+      <a href="#ust">Başa dön ↑</a>
+    </footer>
+  </div>
+</body>
+</html>
